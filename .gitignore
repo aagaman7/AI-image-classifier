@@ -1,10 +1,27 @@
-# Python-generated files
+# --- Python build/cache ---
 __pycache__/
-*.py[oc]
-build/
-dist/
-wheels/
-*.egg-info
+*.pyc
+*.pyo
+*.pyd
+
+# --- Virtual environments ---
+venv/
+.venv/
+
+# --- OS / IDE files ---
+.DS_Store
+Thumbs.db
+*.vscode/
+*.idea/
+
+# --- Dependencies / lock ---
+uv.lock
+
+# --- Machine learning models (too large for GitHub normal repo) ---
+*.h5
+*.keras
+*.ckpt
+
+# --- Local image/data folders ---
 images/
-# Virtual environments
-.venv
+predicting_images/
