@@ -25,3 +25,4 @@ uv.lock
 # --- Local image/data folders ---
 images/
 predicting_images/
+mlp_model.keras/
